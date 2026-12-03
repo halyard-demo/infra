@@ -22,7 +22,7 @@ jobs:
         with:
           role-to-assume: arn:aws:iam::363776342490:role/halyard-pulumi-preview-role
           aws-region: us-east-1
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - name: Install the program's packages
